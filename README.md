@@ -13,13 +13,13 @@ Launch and manage compute, network, and storage resources from your terminal.
 ### macOS / Linux
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/elice-dev/eci-cli/main/scripts/install.sh | sh
+curl -fsSL https://eci.sh/install.sh | sh
 ```
 
 ### Windows (PowerShell)
 
 ```powershell
-powershell -c "irm https://raw.githubusercontent.com/elice-dev/eci-cli/main/scripts/install.ps1 | iex"
+powershell -c "irm https://eci.sh/install.ps1 | iex"
 ```
 
 Supported platforms:
